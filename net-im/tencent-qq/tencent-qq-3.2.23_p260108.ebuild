@@ -48,13 +48,10 @@ RDEPEND="
 	media-libs/openslide
 	media-libs/alsa-lib
 	media-libs/libpulse
+	media-libs/vips
 	system-fdk-aac? ( media-libs/fdk-aac )
 	system-libssh2? ( net-libs/libssh2 )
 	system-openh264? ( media-libs/openh264 )
-	system-vips? (
-		dev-libs/glib
-		media-libs/vips
-	)
 	system-zlib? ( virtual/zlib )
 	bwrap? (
 		sys-apps/bubblewrap
